@@ -1,0 +1,298 @@
+{
+  "unstd_intercept": 2483.7152038095883,
+  "unstd_num": {
+    "age": 0.0,
+    "bmi": -0.5019870235470028,
+    "children": 683.5967038267837,
+    "obese": 124.4729395487928,
+    "smoker_bin": 553.036735814595,
+    "smoker_x_obese": 14684.105214429292,
+    "smoker_x_bmi": 496.3305063500784,
+    "age_sq": 3.2706918409555463
+  },
+  "unstd_cat": {
+    "sex_male": -458.88990672812946,
+    "region_northwest": -0.0,
+    "region_southeast": -307.95961744545514,
+    "region_southwest": -731.564784746441
+  },
+  "best_model": "Lasso (eng)",
+  "test_r2": 0.9090130726896839,
+  "test_rmse": 4088.936248186965,
+  "test_mae": 2254.1604747389583,
+  "test_mape": 28.974339159957463,
+  "tuned_table": [
+    {
+      "Model": "Lasso (eng)",
+      "CV5 R\u00b2": 0.8516319900334819,
+      "5x5 RKF R\u00b2 Mean": 0.8653646182528912,
+      "5x5 RKF R\u00b2 Std": 0.02920397885525081,
+      "Test R\u00b2": 0.9090130726896839,
+      "Test RMSE (INR)": 4088.936248186965,
+      "Test MAE (INR)": 2254.1604747389583,
+      "Best Params": "{'model__alpha': 25}"
+    },
+    {
+      "Model": "Ridge (eng)",
+      "CV5 R\u00b2": 0.8512585644180499,
+      "5x5 RKF R\u00b2 Mean": 0.8650899418503503,
+      "5x5 RKF R\u00b2 Std": 0.02916277050693292,
+      "Test R\u00b2": 0.9091826691880578,
+      "Test RMSE (INR)": 4085.123652561934,
+      "Test MAE (INR)": 2265.48681990221,
+      "Best Params": "{'model__alpha': 2}"
+    },
+    {
+      "Model": "XGBoost (eng)",
+      "CV5 R\u00b2": 0.8476496696472168,
+      "5x5 RKF R\u00b2 Mean": 0.8599036765098572,
+      "5x5 RKF R\u00b2 Std": 0.029204494816413348,
+      "Test R\u00b2": 0.8998149633407593,
+      "Test RMSE (INR)": 4290.642143083014,
+      "Test MAE (INR)": 2467.462646484375,
+      "Best Params": "{'model__subsample': 0.8, 'model__reg_lambda': 1, 'model__reg_alpha': 0, 'model__n_estimators': 200, 'model__max_depth': 2, 'model__learning_rate': 0.03}"
+    },
+    {
+      "Model": "Gradient Boosting (raw)",
+      "CV5 R\u00b2": 0.8447211547039,
+      "5x5 RKF R\u00b2 Mean": 0.8596068035498985,
+      "5x5 RKF R\u00b2 Std": 0.028915172690950154,
+      "Test R\u00b2": 0.9027147697126459,
+      "Test RMSE (INR)": 4228.0907046722805,
+      "Test MAE (INR)": 2481.7123990708656,
+      "Best Params": "{'model__learning_rate': 0.08, 'model__max_depth': 3, 'model__min_samples_leaf': 25, 'model__n_estimators': 60}"
+    },
+    {
+      "Model": "Gradient Boosting (eng)",
+      "CV5 R\u00b2": 0.8460745508291062,
+      "5x5 RKF R\u00b2 Mean": 0.8594665619007358,
+      "5x5 RKF R\u00b2 Std": 0.029013855699462222,
+      "Test R\u00b2": 0.9002985087173693,
+      "Test RMSE (INR)": 4280.274946440264,
+      "Test MAE (INR)": 2465.872415095572,
+      "Best Params": "{'model__learning_rate': 0.08, 'model__max_depth': 2, 'model__min_samples_leaf': 25, 'model__n_estimators': 100}"
+    },
+    {
+      "Model": "Random Forest (eng)",
+      "CV5 R\u00b2": 0.8438027094435541,
+      "5x5 RKF R\u00b2 Mean": 0.8574541284114688,
+      "5x5 RKF R\u00b2 Std": 0.029668692318847525,
+      "Test R\u00b2": 0.9012831700850052,
+      "Test RMSE (INR)": 4259.086301050272,
+      "Test MAE (INR)": 2413.9525156307877,
+      "Best Params": "{'model__max_depth': 5, 'model__min_samples_leaf': 4, 'model__n_estimators': 300}"
+    }
+  ],
+  "baseline_table": [
+    {
+      "Model": "Lasso",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.8514783192742099,
+      "CV5 R\u00b2 Std": 0.020604186116083,
+      "CV5 RMSE": 4470.434246940281,
+      "Test R\u00b2": 0.9092330463095142,
+      "Test RMSE": 4083.9904695241894,
+      "Test MAE": 2262.014154147064
+    },
+    {
+      "Model": "Ridge",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.8512352930797761,
+      "CV5 R\u00b2 Std": 0.020645494233274813,
+      "CV5 RMSE": 4474.029867786634,
+      "Test R\u00b2": 0.90908255493068,
+      "Test RMSE": 4087.374690264046,
+      "Test MAE": 2270.3899831114704
+    },
+    {
+      "Model": "Linear Regression",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.8511522176911821,
+      "CV5 R\u00b2 Std": 0.020606781558432763,
+      "CV5 RMSE": 4475.330398246851,
+      "Test R\u00b2": 0.9089273261199277,
+      "Test RMSE": 4090.8625122216863,
+      "Test MAE": 2276.852835490474
+    },
+    {
+      "Model": "XGBoost",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.846394956111908,
+      "CV5 R\u00b2 Std": 0.025151588201135628,
+      "CV5 RMSE": 4537.3890625,
+      "Test R\u00b2": 0.9007228016853333,
+      "Test RMSE": 4271.15745436761,
+      "Test MAE": 2434.9111328125
+    },
+    {
+      "Model": "XGBoost",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.8458858489990234,
+      "CV5 R\u00b2 Std": 0.02487779478837242,
+      "CV5 RMSE": 4545.78125,
+      "Test R\u00b2": 0.9023696780204773,
+      "Test RMSE": 4235.58284064897,
+      "Test MAE": 2469.437255859375
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.8342173792177039,
+      "CV5 R\u00b2 Std": 0.026684325056952396,
+      "CV5 RMSE": 4715.881602901175,
+      "Test R\u00b2": 0.9008563879867466,
+      "Test RMSE": 4268.283017604774,
+      "Test MAE": 2517.4678305027105
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.8323650659314413,
+      "CV5 R\u00b2 Std": 0.02624487608654817,
+      "CV5 RMSE": 4742.547102666844,
+      "Test R\u00b2": 0.9022001542383528,
+      "Test RMSE": 4239.25874664273,
+      "Test MAE": 2444.1542712418413
+    },
+    {
+      "Model": "Decision Tree",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.8292935492499856,
+      "CV5 R\u00b2 Std": 0.03440253972025181,
+      "CV5 RMSE": 4774.146898530358,
+      "Test R\u00b2": 0.8940896757972968,
+      "Test RMSE": 4411.537636335603,
+      "Test MAE": 2656.8390786583914
+    },
+    {
+      "Model": "Decision Tree",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.8255241393886319,
+      "CV5 R\u00b2 Std": 0.0354135304228458,
+      "CV5 RMSE": 4825.521385728068,
+      "Test R\u00b2": 0.8912105527939065,
+      "Test RMSE": 4471.0983692822865,
+      "Test MAE": 2684.185949874536
+    },
+    {
+      "Model": "Random Forest",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.8183048314615731,
+      "CV5 R\u00b2 Std": 0.029272329264516162,
+      "CV5 RMSE": 4938.415728232129,
+      "Test R\u00b2": 0.8806254039975911,
+      "Test RMSE": 4683.567647413562,
+      "Test MAE": 2626.8779709240675
+    },
+    {
+      "Model": "Random Forest",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.8179310527335432,
+      "CV5 R\u00b2 Std": 0.027917198392751388,
+      "CV5 RMSE": 4945.761978846227,
+      "Test R\u00b2": 0.8786825948763285,
+      "Test RMSE": 4721.52611612023,
+      "Test MAE": 2672.8845351839564
+    },
+    {
+      "Model": "Extra Trees",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.8041531906593941,
+      "CV5 R\u00b2 Std": 0.03281395287748654,
+      "CV5 RMSE": 5126.019197402779,
+      "Test R\u00b2": 0.852065608127929,
+      "Test RMSE": 5213.812576869767,
+      "Test MAE": 2701.44224396362
+    },
+    {
+      "Model": "Extra Trees",
+      "Features": "Engineered",
+      "CV5 R\u00b2 Mean": 0.7964919902642393,
+      "CV5 R\u00b2 Std": 0.0314032689351308,
+      "CV5 RMSE": 5229.623684132687,
+      "Test R\u00b2": 0.8559076065261294,
+      "Test RMSE": 5145.663327795538,
+      "Test MAE": 2684.4440876076496
+    },
+    {
+      "Model": "Lasso",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.7229704627715695,
+      "CV5 R\u00b2 Std": 0.027966687407275745,
+      "CV5 RMSE": 6121.873977606711,
+      "Test R\u00b2": 0.8060672233307444,
+      "Test RMSE": 5969.616715443627,
+      "Test MAE": 4184.381085098452
+    },
+    {
+      "Model": "Ridge",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.7228085476876116,
+      "CV5 R\u00b2 Std": 0.027787755211161055,
+      "CV5 RMSE": 6123.906791405814,
+      "Test R\u00b2": 0.8059213292402461,
+      "Test RMSE": 5971.861740959915,
+      "Test MAE": 4193.891909470005
+    },
+    {
+      "Model": "Linear Regression",
+      "Features": "Raw",
+      "CV5 R\u00b2 Mean": 0.722784456117183,
+      "CV5 R\u00b2 Std": 0.02825962357184456,
+      "CV5 RMSE": 6123.651283667275,
+      "Test R\u00b2": 0.8069287081198011,
+      "Test RMSE": 5956.342894363589,
+      "Test MAE": 4177.045561036326
+    }
+  ],
+  "coef_table": [
+    {
+      "Feature": "smoker_x_bmi",
+      "Std_Coef": 6169.808276327735
+    },
+    {
+      "Feature": "smoker_x_obese",
+      "Std_Coef": 4407.062476414535
+    },
+    {
+      "Feature": "age_sq",
+      "Std_Coef": 3672.4473666831855
+    },
+    {
+      "Feature": "children",
+      "Std_Coef": 816.3263754810721
+    },
+    {
+      "Feature": "region_southwest",
+      "Std_Coef": -731.564784746441
+    },
+    {
+      "Feature": "sex_male",
+      "Std_Coef": -458.88990672812946
+    },
+    {
+      "Feature": "region_southeast",
+      "Std_Coef": -307.95961744545514
+    },
+    {
+      "Feature": "smoker_bin",
+      "Std_Coef": 221.29225756936864
+    },
+    {
+      "Feature": "obese",
+      "Std_Coef": 62.1991797111992
+    },
+    {
+      "Feature": "bmi",
+      "Std_Coef": -3.036524600398127
+    },
+    {
+      "Feature": "age",
+      "Std_Coef": 0.0
+    },
+    {
+      "Feature": "region_northwest",
+      "Std_Coef": -0.0
+    }
+  ]
+}
